@@ -1,0 +1,26 @@
+SMS Spam Detection Model Report
+====================================
+
+Best model: Linear SVM
+Best spam F1-score: 0.9178
+
+Evaluation method: 5-fold stratified cross-validation
+Metric: spam F1-score
+
+Model: Naive Bayes
+Spam F1-score: 0.8615 +/- 0.0094
+------------------------------------
+
+Model: Logistic Regression
+Spam F1-score: 0.8477 +/- 0.0200
+------------------------------------
+
+Model: Linear SVM
+Spam F1-score: 0.9178 +/- 0.0113
+------------------------------------
+
+Model comparison:
+              model  spam_f1_mean  spam_f1_std
+         Linear SVM      0.917843     0.011281
+        Naive Bayes      0.861514     0.009372
+Logistic Regression      0.847728     0.019964

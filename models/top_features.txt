@@ -1,0 +1,110 @@
+Model: Naive Bayes
+==================
+
+Top spam-associated words/phrases:
+claim                    3.0044
+prize                    2.8761
+won                      2.6825
+number prize             2.4991
+link                     2.4625
+number cash              2.4368
+claim number             2.4051
+guaranteed               2.3986
+urgent                   2.2797
+ppm                      2.2768
+won number               2.2633
+number ppm               2.2502
+number claim             2.2404
+guaranteed number        2.2375
+tone                     2.2168
+
+Top ham-associated words/phrases:
+ok                       -3.5695
+ill                      -3.5138
+ltgt                     -3.4156
+come                     -3.3320
+later                    -3.2962
+lor                      -3.2500
+im                       -3.1482
+home                     -3.0897
+sorry                    -2.9660
+da                       -2.9192
+got                      -2.8152
+going                    -2.8134
+ill later                -2.7770
+oh                       -2.7744
+sorry ill                -2.7127
+
+Model: Logistic Regression
+==========================
+
+Top spam-associated words/phrases:
+number                   12.7649
+link                     5.0114
+free                     3.8796
+text                     3.6901
+mobile                   3.4897
+reply                    3.4470
+stop                     3.2293
+txt                      2.9273
+service                  2.8527
+number number            2.6569
+delivery                 2.2864
+claim                    2.2162
+message                  2.1381
+new                      2.0118
+details                  1.9071
+
+Top ham-associated words/phrases:
+ok                       -2.0415
+ltgt                     -1.9994
+im                       -1.7436
+ill                      -1.7374
+lor                      -1.5594
+got                      -1.4802
+come                     -1.4391
+home                     -1.3178
+da                       -1.2206
+going                    -1.1086
+dont                     -1.0689
+later                    -1.0295
+work                     -0.9952
+wat                      -0.9881
+hey                      -0.9704
+
+Model: Linear SVM
+=================
+
+Top spam-associated words/phrases:
+number                   2.9106
+link                     2.7801
+mobile                   1.6907
+txt                      1.6712
+service                  1.6349
+text                     1.6339
+reply                    1.5419
+stop                     1.4071
+free                     1.2778
+claim                    1.2753
+delivery                 1.2735
+ringtone                 1.2001
+content                  1.1238
+wap                      1.0529
+win                      1.0047
+
+Top ham-associated words/phrases:
+ltgt                     -0.9287
+ok                       -0.7602
+ill                      -0.7546
+got                      -0.5736
+hey                      -0.5562
+home                     -0.5334
+account number           -0.5292
+lor                      -0.5149
+im                       -0.4967
+number ltgt              -0.4835
+thats                    -0.4739
+said                     -0.4702
+later                    -0.4683
+da                       -0.4591
+wan                      -0.4552

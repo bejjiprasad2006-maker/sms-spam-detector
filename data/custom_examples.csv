@@ -1,0 +1,37 @@
+label,message
+spam,Urgent suspicious activity detected on your bank account confirm your details now
+spam,Your parcel is waiting pay a small delivery fee here to release it today
+spam,Your package could not be delivered pay the redelivery charge now
+spam,Security alert your account will be locked verify your identity immediately
+spam,Unusual login detected update your banking details to avoid suspension
+spam,Your debit card has been blocked confirm your card details to reactivate
+spam,You have unpaid customs fees for your delivery pay now to receive your parcel
+spam,Final notice your delivery is on hold click to arrange payment
+spam,Your wallet reward is expiring today verify your phone number to claim
+spam,Important bank notice confirm your password and OTP to secure your account
+spam,Your loan offer is approved pay processing fee to receive funds today
+spam,Congratulations your number was selected for a cash reward reply YES to claim
+spam,The refund could not be processed please verify your details again
+spam,The payment is pending kindly complete the small verification step
+spam,Your refund is on hold confirm your account details to receive the amount
+spam,Payment failed verify your banking information to continue
+spam,Your service request is incomplete confirm your personal information now
+spam,Your transfer is blocked complete identity verification to release it
+spam,We could not process your refund update your payment details immediately
+spam,Your bill payment is pending verify your account to avoid service suspension
+spam,Action required complete the verification step to restore your payment access
+spam,Your refund approval is waiting confirm your card details today
+ham,I got a bank alert for my salary credit this morning
+ham,The parcel arrived at home please collect it from the security desk
+ham,I paid the delivery fee already so you do not need to pay anything
+ham,Can you check if the courier called you about the package
+ham,I will visit the bank tomorrow to update my address
+ham,My account statement is ready I will download it later
+ham,Please keep your phone nearby because the delivery person may call
+ham,I received the card replacement message from the bank and will verify it in the app
+ham,The refund from the store was processed and should arrive tomorrow
+ham,My payment is still pending in the app but the bank said it will clear today
+ham,I need to verify the payment amount before sending it to you
+ham,Can you confirm whether you received the refund from the shop
+ham,The service request was completed and no extra verification is needed
+ham,I will check the pending payment after class
